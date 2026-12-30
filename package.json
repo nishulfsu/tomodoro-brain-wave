@@ -1,0 +1,14 @@
+{
+  "name": "tomodoro-brainwave",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tomodoro fork (Brainwave Edition): a zero-build, offline-ready Pomodoro PWA with brainwave audio, tasks, statistics, and Picture-in-Picture.",
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "python3 -m http.server 8470"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

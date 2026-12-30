@@ -1,0 +1,9 @@
+# Tomodoro — Brainwave Edition
+# docker compose up --build -d  →  http://localhost:${TOMODORO_PORT:-8470}
+services:
+  tomodoro:
+    build: .
+    container_name: tomodoro-brainwave
+    ports:
+      - "${TOMODORO_PORT:-8470}:80"
+    restart: unless-stopped

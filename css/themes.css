@@ -1,0 +1,250 @@
+/*
+ * Tomodoro — Brainwave Edition theme palettes.
+ * Built-in themes and accents are expressed as CSS custom properties so the
+ * interface (and the Picture-in-Picture window) can read one shared palette.
+ * JavaScript mirrors these values in THEMES / ACCENTS and adds derived tokens
+ * for custom themes.
+ */
+
+:root {
+	color-scheme: dark;
+	--bgcolor: #222230;
+	--bgcolor2: #333340;
+	--color: #eeeeff;
+	--coloraccent: #b2b2ff;
+	--focus: #d64f4f;
+	--short: #26baba;
+	--long: #5fbbe6;
+	--accent-ink: #14141c;
+	--accent-soft: rgba(178, 178, 255, 0.16);
+	--accent-line: rgba(178, 178, 255, 0.42);
+	--mode-color: var(--focus);
+}
+
+[data-theme="dark"] {
+	color-scheme: dark;
+}
+
+[data-theme="dark"][data-accent="red"] {
+	--bgcolor: #252222;
+	--bgcolor2: #403333;
+	--color: #ffeeee;
+	--coloraccent: #ffaaaa;
+}
+
+[data-theme="dark"][data-accent="violet"] {
+	--bgcolor: #252225;
+	--bgcolor2: #3a2a3a;
+	--color: #ffeeff;
+	--coloraccent: #ee82ee;
+}
+
+[data-theme="dark"][data-accent="blue"] {
+	--bgcolor: #131320;
+	--bgcolor2: #1d3752;
+	--color: #eeeeff;
+	--coloraccent: #9bb2ff;
+}
+
+[data-theme="dark"][data-accent="lavender"] {
+	--bgcolor: #222230;
+	--bgcolor2: #333340;
+	--color: #eeeeff;
+	--coloraccent: #b2b2ff;
+}
+
+[data-theme="dark"][data-accent="green"] {
+	--bgcolor: #1d201d;
+	--bgcolor2: #143814;
+	--color: #eeffee;
+	--coloraccent: #8dd48d;
+}
+
+[data-theme="dark"][data-accent="teal"] {
+	--bgcolor: #111f1f;
+	--bgcolor2: #334040;
+	--color: #eeffff;
+	--coloraccent: #00aaaa;
+}
+
+[data-theme="dark"][data-accent="grey"] {
+	--bgcolor: #222222;
+	--bgcolor2: #444444;
+	--color: #dddddd;
+	--coloraccent: #aaaaaa;
+}
+
+[data-theme="black"] {
+	color-scheme: dark;
+}
+
+[data-theme="black"][data-accent="red"] {
+	--bgcolor: #000000;
+	--bgcolor2: #403333;
+	--color: #ffeeee;
+	--coloraccent: #ffaaaa;
+}
+
+[data-theme="black"][data-accent="violet"] {
+	--bgcolor: #000000;
+	--bgcolor2: #312131;
+	--color: #ffeeff;
+	--coloraccent: #ee82ee;
+}
+
+[data-theme="black"][data-accent="blue"] {
+	--bgcolor: #000000;
+	--bgcolor2: #1d3752;
+	--color: #eeeeff;
+	--coloraccent: #9bb2ff;
+}
+
+[data-theme="black"][data-accent="lavender"] {
+	--bgcolor: #000000;
+	--bgcolor2: #333340;
+	--color: #eeeeff;
+	--coloraccent: #b2b2ff;
+}
+
+[data-theme="black"][data-accent="green"] {
+	--bgcolor: #000000;
+	--bgcolor2: #143814;
+	--color: #eeffee;
+	--coloraccent: #8dd48d;
+}
+
+[data-theme="black"][data-accent="teal"] {
+	--bgcolor: #000000;
+	--bgcolor2: #303f3f;
+	--color: #eeffff;
+	--coloraccent: #00aaaa;
+}
+
+[data-theme="black"][data-accent="grey"] {
+	--bgcolor: #000000;
+	--bgcolor2: #444444;
+	--color: #dddddd;
+	--coloraccent: #aaaaaa;
+}
+
+[data-theme="light"] {
+	color-scheme: light;
+}
+
+[data-theme="light"][data-accent="red"] {
+	--bgcolor: #fff3f3;
+	--bgcolor2: #ffd2d2;
+	--color: #222222;
+	--coloraccent: #d64f4f;
+}
+
+[data-theme="light"][data-accent="violet"] {
+	--bgcolor: #fff3ff;
+	--bgcolor2: #ffd2ff;
+	--color: #222222;
+	--coloraccent: #ee82ee;
+}
+
+[data-theme="light"][data-accent="blue"] {
+	--bgcolor: #f3f3ff;
+	--bgcolor2: #d2d2ff;
+	--color: #222222;
+	--coloraccent: #4169e4;
+}
+
+[data-theme="light"][data-accent="lavender"] {
+	--bgcolor: #faf1ff;
+	--bgcolor2: #e2d4ff;
+	--color: #222222;
+	--coloraccent: #8b51ff;
+}
+
+[data-theme="light"][data-accent="teal"] {
+	--bgcolor: #faffff;
+	--bgcolor2: #cbebeb;
+	--color: #222222;
+	--coloraccent: #008080;
+}
+
+[data-theme="light"][data-accent="green"] {
+	--bgcolor: #f3fff3;
+	--bgcolor2: #cafcc1;
+	--color: #222222;
+	--coloraccent: #39743d;
+}
+
+[data-theme="light"][data-accent="grey"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #dddddd;
+	--color: #333333;
+	--coloraccent: #555555;
+}
+
+[data-theme="white"] {
+	color-scheme: light;
+}
+
+[data-theme="white"][data-accent="red"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #ffd2d2;
+	--color: #222222;
+	--coloraccent: #ee7777;
+}
+
+[data-theme="white"][data-accent="violet"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #ffd2ff;
+	--color: #222222;
+	--coloraccent: #ee82ee;
+}
+
+[data-theme="white"][data-accent="blue"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #d2d2ff;
+	--color: #222222;
+	--coloraccent: #4169e4;
+}
+
+[data-theme="white"][data-accent="lavender"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #e2d4ff;
+	--color: #222222;
+	--coloraccent: #8b51ff;
+}
+
+[data-theme="white"][data-accent="teal"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #cbebeb;
+	--color: #222222;
+	--coloraccent: #008080;
+}
+
+[data-theme="white"][data-accent="green"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #cafcc1;
+	--color: #222222;
+	--coloraccent: #39743d;
+}
+
+[data-theme="white"][data-accent="grey"] {
+	--bgcolor: #ffffff;
+	--bgcolor2: #dddddd;
+	--color: #333333;
+	--coloraccent: #555555;
+}
+
+/* Mode colors are shared across every theme so phase identity stays stable. */
+body[data-mode="focus"],
+[data-mode="focus"] {
+	--mode-color: var(--focus);
+}
+
+body[data-mode="short"],
+[data-mode="short"] {
+	--mode-color: var(--short);
+}
+
+body[data-mode="long"],
+[data-mode="long"] {
+	--mode-color: var(--long);
+}

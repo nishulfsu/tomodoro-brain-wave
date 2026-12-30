@@ -1,0 +1,28 @@
+# Optional Compose overlay enabling the LAN multi-device sync sidecar.
+# Run with:
+#   docker compose -f docker-compose.yml -f docker-compose.sync.yml up --build -d
+# Then set Sync URL to `/api/sync` inside Settings -> Sync.
+
+services:
+  tomodoro:
+    volumes:
+      - ./nginx.sync.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - tomodoro-sync
+
+  tomodoro-sync:
+    image: node:20-alpine
+    container_name: tomodoro-sync
+    working_dir: /app
+    command: ["node", "server/sync-server.js"]
+    environment:
+      PORT: "8471"
+      DATA_FILE: /data/tomodoro-sync.json
+      SYNC_TOKEN: "${TOMODORO_SYNC_TOKEN:-}"
+    volumes:
+      - ./server:/app/server:ro
+      - tomodoro-sync-data:/data
+    restart: unless-stopped
+
+volumes:
+  tomodoro-sync-data:
